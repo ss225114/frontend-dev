@@ -1,0 +1,27 @@
+.slide {
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.6);
+  cursor: pointer;
+}
+
+.dot.active {
+  background: white;
+}
+
+
+
+.accordion-content { display: none; }
+.accordion-item.active .accordion-content { display: block; }
+
+::-webkit-scrollbar { display: none; }

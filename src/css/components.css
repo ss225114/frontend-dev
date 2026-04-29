@@ -1,0 +1,30 @@
+.card {
+  @apply bg-white rounded-2xl shadow hover:shadow-xl transition overflow-hidden;
+}
+
+.tourCard {
+  @apply bg-white border border-gray-200 rounded-[24px] p-3 hover:shadow-xl transition;
+}
+
+.btn {
+  @apply px-5 py-2 rounded-xl font-semibold;
+}
+
+.btn-primary {
+  @apply bg-primary text-black;
+}
+
+.tab-btn {
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  color: black;
+}
+
+.active-tab {
+  color: black;
+  border-bottom: 2px solid #ffb703;
+}
